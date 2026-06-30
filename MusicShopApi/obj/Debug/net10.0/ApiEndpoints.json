@@ -1,0 +1,102 @@
+[
+  {
+    "ContainingType": "MusicShopApi.Controllers.CategoriasController",
+    "Method": "Lista",
+    "RelativePath": "api/Categorias/ListaCategoria",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MusicShopApi.Controllers.ProductosController",
+    "Method": "Agregar",
+    "RelativePath": "api/Productos/AgregarProducto",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "MusicShopApi.Models.Producto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MusicShopApi.Controllers.ProductosController",
+    "Method": "Buscar",
+    "RelativePath": "api/Productos/BuscarProducto/{nombre}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "nombre",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MusicShopApi.Controllers.ProductosController",
+    "Method": "Eliminar",
+    "RelativePath": "api/Productos/EliminarProducto/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MusicShopApi.Controllers.ProductosController",
+    "Method": "Lista",
+    "RelativePath": "api/Productos/ListaProducto",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MusicShopApi.Controllers.ProductosController",
+    "Method": "Modificar",
+    "RelativePath": "api/Productos/ModificarProducto",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "MusicShopApi.Models.Producto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "MusicShopApi.Controllers.ProductosController",
+    "Method": "ProductoPorCategoria",
+    "RelativePath": "api/Productos/ProductoPorCategoria/{idCategoria}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "idCategoria",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
